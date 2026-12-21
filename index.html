@@ -388,7 +388,7 @@ const ph=(it,i)=>`<svg class="ph" viewBox="0 0 200 250" aria-hidden="true"><rect
 
  /* hero: live 3D of the first model on the real site */
  if(PREVIEW)$('heroTag').parentElement.style.display='none';
- if(!PREVIEW&&items[0]){$('heroView').insertAdjacentHTML('afterbegin',`<iframe src="${esc(items[0].link)}" title="${esc(items[0].ten)}" loading="lazy" allow="fullscreen; gyroscope; accelerometer"></iframe>`);$('heroTag').textContent=items[0].ten+' · kéo để xoay 360 độ'}
+ if(!PREVIEW&&items[0]){$('heroView').querySelector('svg').remove();$('heroView').insertAdjacentHTML('afterbegin',`<iframe src="${esc(items[0].link)}" title="${esc(items[0].ten)}" loading="lazy" allow="fullscreen; gyroscope; accelerometer"></iframe>`);$('heroTag').textContent=items[0].ten+' · kéo để xoay 360 độ'}
 
  const V=$('viewer');let cur=0;
  const open=i=>{cur=(i+list.length)%list.length;const it=list[cur];
