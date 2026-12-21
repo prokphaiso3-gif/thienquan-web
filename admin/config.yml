@@ -1,0 +1,78 @@
+# Trang quản trị: https://<ten-web>.netlify.app/admin
+backend:
+  name: git-gateway
+  branch: main
+locale: vi
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: noi_dung
+    label: Nội dung web
+    editor: { preview: false }
+    files:
+      - name: du_an
+        label: Dự án đã làm
+        file: content/projects.json
+        fields:
+          - label: Danh sách dự án
+            name: items
+            label_singular: dự án
+            widget: list
+            summary: "{{fields.ten}} · {{fields.dia_diem}}"
+            fields:
+              - { label: Tên dự án, name: ten, widget: string }
+              - { label: Loại công trình, name: nhom, widget: select, options: ["Nhà phố", "Biệt thự", "Nhà cấp 4", "Căn hộ", "Homestay & shop", "Nội thất", "Cải tạo"] }
+              - { label: Địa điểm, name: dia_diem, widget: string, required: false }
+              - { label: Năm hoàn thành, name: nam, widget: string, required: false }
+              - { label: Mô tả ngắn, name: mo_ta, widget: text, required: false }
+              - { label: Ảnh đại diện, name: anh_bia, widget: image }
+              - label: Ảnh khác
+                name: anh
+                widget: list
+                required: false
+                label_singular: ảnh
+                field: { label: Ảnh, name: anh, widget: image }
+      - name: showroom
+        label: Showroom ảo (3D)
+        file: content/showroom.json
+        fields:
+          - label: Danh sách phòng 3D
+            name: items
+            label_singular: mẫu 3D
+            widget: list
+            summary: "{{fields.nhom}} · {{fields.ten}}"
+            fields:
+              - { label: Tên, name: ten, widget: string }
+              - { label: Nhóm, name: nhom, widget: select, options: ["Nhà phố & sân vườn", "Chung cư", "Homestay & shop", "Duplex"] }
+              - { label: Link 3D (Jega 720), name: link, widget: string, hint: "Dán link dạng https://www.jegaai.com/720/S..." }
+              - { label: Ảnh đại diện (không bắt buộc), name: anh, widget: image, required: false }
+      - name: thong_tin
+        label: Thông tin công ty
+        file: content/site.json
+        fields:
+          - { label: Tên công ty, name: ten, widget: string }
+          - { label: Khẩu hiệu, name: khau_hieu, widget: string }
+          - { label: Giới thiệu, name: gioi_thieu, widget: text }
+          - label: Điểm mạnh
+            name: diem_manh
+            widget: list
+            fields:
+              - { label: Tiêu đề, name: tieu_de, widget: string }
+              - { label: Mô tả, name: mo_ta, widget: string }
+          - label: Dịch vụ
+            name: dich_vu
+            widget: list
+            fields:
+              - { label: Tên, name: ten, widget: string }
+              - { label: Mô tả, name: mo_ta, widget: string }
+          - label: Số điện thoại
+            name: dien_thoai
+            widget: list
+            fields:
+              - { label: Tên người, name: ten, widget: string }
+              - { label: Số, name: so, widget: string }
+          - { label: Địa chỉ, name: dia_chi, widget: string }
+          - { label: Giờ làm việc, name: gio_lam_viec, widget: string }
+          - { label: Link Facebook, name: facebook, widget: string }
+          - { label: Số Zalo (viết liền), name: zalo, widget: string }
