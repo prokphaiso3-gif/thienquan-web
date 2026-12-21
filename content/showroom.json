@@ -1,0 +1,340 @@
+{
+  "items": [
+    {
+      "ten": "Nhà phố miền Tây",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S142311158",
+      "anh": ""
+    },
+    {
+      "ten": "Trang House - gác lửng",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S164782416",
+      "anh": ""
+    },
+    {
+      "ten": "AK House - Long Khánh",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S163143004",
+      "anh": ""
+    },
+    {
+      "ten": "Tam hợp viện",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S163001260",
+      "anh": ""
+    },
+    {
+      "ten": "AK House Tây Ninh",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S163670192",
+      "anh": ""
+    },
+    {
+      "ten": "Nhà cấp 4 - Phụng",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S158585104",
+      "anh": ""
+    },
+    {
+      "ten": "Mái Thái - An Giang",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S161078512",
+      "anh": ""
+    },
+    {
+      "ten": "Long House",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S146355728",
+      "anh": ""
+    },
+    {
+      "ten": "Lộc House",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S149995494",
+      "anh": ""
+    },
+    {
+      "ten": "Tuấn Anh House",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S152747200",
+      "anh": ""
+    },
+    {
+      "ten": "Trì - gác lửng",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S156895636",
+      "anh": ""
+    },
+    {
+      "ten": "Chú Quyết",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S149578808",
+      "anh": ""
+    },
+    {
+      "ten": "Nhí - Bà Rịa",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S162790288",
+      "anh": ""
+    },
+    {
+      "ten": "Lộc House 2",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S149619260",
+      "anh": ""
+    },
+    {
+      "ten": "Thế - gác lửng",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S162243510",
+      "anh": ""
+    },
+    {
+      "ten": "Le Anh room 1",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S155326376",
+      "anh": ""
+    },
+    {
+      "ten": "Le Anh room 2",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S155252506",
+      "anh": ""
+    },
+    {
+      "ten": "Le Anh room 3",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S155071236",
+      "anh": ""
+    },
+    {
+      "ten": "Nhà mái Nhật",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S160804386",
+      "anh": ""
+    },
+    {
+      "ten": "Cải tạo Kiệt",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S163410082",
+      "anh": ""
+    },
+    {
+      "ten": "Hiếu - tân cổ điển",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S162163368",
+      "anh": ""
+    },
+    {
+      "ten": "Biệt thự VID",
+      "nhom": "Nhà phố & sân vườn",
+      "link": "https://www.jegaai.com/720/S157432312",
+      "anh": ""
+    },
+    {
+      "ten": "CC Nhật - Trung",
+      "nhom": "Chung cư",
+      "link": "https://www.jegaai.com/720/S154248516",
+      "anh": ""
+    },
+    {
+      "ten": "NOXH SH",
+      "nhom": "Chung cư",
+      "link": "https://www.jegaai.com/720/S152328072",
+      "anh": ""
+    },
+    {
+      "ten": "Gu Build",
+      "nhom": "Chung cư",
+      "link": "https://www.jegaai.com/720/S151408740",
+      "anh": ""
+    },
+    {
+      "ten": "CC A Tuấn",
+      "nhom": "Chung cư",
+      "link": "https://www.jegaai.com/720/S141128792",
+      "anh": ""
+    },
+    {
+      "ten": "Việt - Hàn NOXH",
+      "nhom": "Chung cư",
+      "link": "https://www.jegaai.com/720/S152055868",
+      "anh": ""
+    },
+    {
+      "ten": "Trung Dũng - Cam",
+      "nhom": "Chung cư",
+      "link": "https://www.jegaai.com/720/S155127602",
+      "anh": ""
+    },
+    {
+      "ten": "Bắc Âu LEED",
+      "nhom": "Chung cư",
+      "link": "https://www.jegaai.com/720/S151625928",
+      "anh": ""
+    },
+    {
+      "ten": "CC A Trung",
+      "nhom": "Chung cư",
+      "link": "https://www.jegaai.com/720/S153562162",
+      "anh": ""
+    },
+    {
+      "ten": "Flexfix",
+      "nhom": "Chung cư",
+      "link": "https://www.jegaai.com/720/S151798458",
+      "anh": ""
+    },
+    {
+      "ten": "Homestay Khang Mai 1",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S165503056",
+      "anh": ""
+    },
+    {
+      "ten": "Nhà hàng Nhật Bản - Meiwei",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S164362718",
+      "anh": ""
+    },
+    {
+      "ten": "Shop Hải Dương",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S155494106",
+      "anh": ""
+    },
+    {
+      "ten": "Hoa Hồng Nhung",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S151105402",
+      "anh": ""
+    },
+    {
+      "ten": "Homestay giá rẻ",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S153638932",
+      "anh": ""
+    },
+    {
+      "ten": "Shop mỹ phẩm",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S153216888",
+      "anh": ""
+    },
+    {
+      "ten": "Phòng ngủ A Huy",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S150930770",
+      "anh": ""
+    },
+    {
+      "ten": "Cải tạo A Tráng",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S149224458",
+      "anh": ""
+    },
+    {
+      "ten": "Phòng trà",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S147758124",
+      "anh": ""
+    },
+    {
+      "ten": "Đại Lâm 1",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S151364452",
+      "anh": ""
+    },
+    {
+      "ten": "Đại Lâm 2",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S149005848",
+      "anh": ""
+    },
+    {
+      "ten": "Nhà gỗ đỏ",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S144717724",
+      "anh": ""
+    },
+    {
+      "ten": "Homestay phân khúc thấp",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S153704416",
+      "anh": ""
+    },
+    {
+      "ten": "Homestay giá rẻ 2",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S153380398",
+      "anh": ""
+    },
+    {
+      "ten": "Phòng ngủ tầng",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S146983896",
+      "anh": ""
+    },
+    {
+      "ten": "Scan",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S145886810",
+      "anh": ""
+    },
+    {
+      "ten": "Bếp biệt thự",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S154534172",
+      "anh": ""
+    },
+    {
+      "ten": "Chinh House",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S149355242",
+      "anh": ""
+    },
+    {
+      "ten": "AK House Xuân Lộc",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S150686298",
+      "anh": ""
+    },
+    {
+      "ten": "Đại Lâm 3",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S147607426",
+      "anh": ""
+    },
+    {
+      "ten": "Nhà cấp 4",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S153930832",
+      "anh": ""
+    },
+    {
+      "ten": "Homestay - An Duy",
+      "nhom": "Homestay & shop",
+      "link": "https://www.jegaai.com/720/S162652468",
+      "anh": ""
+    },
+    {
+      "ten": "A Long DL",
+      "nhom": "Duplex",
+      "link": "https://www.jegaai.com/720/S150459688",
+      "anh": ""
+    },
+    {
+      "ten": "PN DL",
+      "nhom": "Duplex",
+      "link": "https://www.jegaai.com/720/S150484160",
+      "anh": ""
+    },
+    {
+      "ten": "Phối gạch",
+      "nhom": "Duplex",
+      "link": "https://www.jegaai.com/720/S145951394",
+      "anh": ""
+    }
+  ]
+}
