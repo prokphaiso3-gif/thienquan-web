@@ -427,7 +427,7 @@ const ph=(it,i)=>`<svg class="ph" viewBox="0 0 200 250" aria-hidden="true"><rect
 })();
 
 /* Netlify Identity: send invite / login links to the admin page */
-if(/(invite|recovery|confirmation)_token|access_token/.test(location.hash)&&!PREVIEW){const s=document.createElement('script');s.src='https://identity.netlify.com/v1/netlify-identity-widget.js';s.onload=()=>{const ni=window.netlifyIdentity;ni.on('init',u=>{if(!u)ni.on('login',()=>{location.href='/admin/'})});ni.init()};document.head.appendChild(s)}
+if(/(invite|recovery|confirmation)_token|access_token/.test(location.hash)&&!PREVIEW){location.replace('/admin/'+location.hash)}
 }
 </script>
 </body>
