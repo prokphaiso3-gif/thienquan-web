@@ -40,16 +40,16 @@
   ],
   "dien_thoai": [
     {
-      "ten": "Phong",
-      "so": "0983 824 645"
-    },
-    {
       "ten": "Năng",
       "so": "0398 572 412"
+    },
+    {
+      "ten": "Phong",
+      "so": "0983 824 645"
     }
   ],
   "dia_chi": "Đường Mạc Thanh Đạm, Phước Điền, TT. Phước Hải, Đất Đỏ, Bà Rịa - Vũng Tàu",
   "gio_lam_viec": "Mở cửa tất cả các ngày",
   "facebook": "https://www.facebook.com/profile.php?id=61553119684069",
-  "zalo": "0983824645"
+  "zalo": "0398572412"
 }
