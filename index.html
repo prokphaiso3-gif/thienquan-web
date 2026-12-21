@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiên Quân - Thiết kế xây dựng nội thất</title>
+<meta name="claude:search" content="Website của một công ty thiết kế, xây dựng và nội thất ở Phước Hải, gồm giới thiệu, dịch vụ, showroom ảo với các phương án 3D xoay 360 độ, mục dự án đã làm và liên hệ. Giao diện xanh đen và cam, phong cách studio kiến trúc. Giống website công ty xây dựng, portfolio kiến trúc hay virtual tour.">
+<meta name="description" content="Thiên Quân: xây dựng trọn gói, nội thất sỉ và lẻ tại Phước Hải, Bà Rịa - Vũng Tàu. Xem showroom ảo 3D xoay 360 độ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d141a);--ink:light-dark(#111a21,#eef2f4);--mute:light-dark(#5b6670,#9fabb5);
+--soft:light-dark(#f2f4f5,#151f27);--line:light-dark(#e2e6e9,#24313b);--card:light-dark(#fff,#121b22);
+--navy:#0f1921;--navy2:#172531;--or:#ef7d1a;--or2:light-dark(#c9620b,#ff9a42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:700}
+h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 1em;max-width:64ch}
+.band{padding-block:clamp(56px,8vw,120px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.kick{display:flex;align-items:center;gap:12px;color:var(--or2);font-weight:600;font-size:15px;margin-bottom:18px}
+.kick::before{content:"";width:28px;height:2px;background:currentColor}
+.lead{font-size:18px;color:var(--mute);font-weight:300}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px;margin-bottom:clamp(28px,4vw,48px)}
+.head p{margin:0;max-width:46ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:0;border-radius:2px;background:var(--or);color:#fff;font:600 15px "Be Vietnam Pro",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:#d96c0e}
+.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.btn.line:hover{background:#ffffff14}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.dark{background:var(--navy);color:#eef2f4}
+.dark .lead,.dark .mute{color:#a9b6c0}
+.soft{background:var(--soft)}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:#0f1921f0;backdrop-filter:blur(8px);color:#eef2f4;border-bottom:1px solid #ffffff14}
+header .in{display:flex;align-items:center;gap:20px;min-height:70px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.logo b{display:block;font-size:18px;font-weight:800;letter-spacing:.02em}
+.logo span{display:block;font-size:12px;color:#a9b6c0;letter-spacing:.02em;line-height:1.2}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;padding:10px 14px;font-size:15px;color:#c9d3da;font-weight:500}
+nav a:hover{color:#fff}
+header .call{flex:none;min-height:44px;padding:0 18px}
+@media(max-width:980px){header .call{display:none}}
+@media(max-width:720px){header .in{flex-wrap:wrap;gap:0;padding-top:8px}nav{margin:0 -14px;width:calc(100% + 28px)}}
+
+/* hero */
+.hero{padding-top:clamp(40px,6vw,80px);padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--or)}
+.hero .lead{margin-bottom:30px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.view{position:relative;aspect-ratio:4/3;background:#0a1117;overflow:hidden;border-radius:2px}
+.view iframe,.view svg{position:absolute;inset:0;width:100%;height:100%;border:0}
+.view .tag{position:absolute;left:16px;bottom:16px;background:#0f1921d9;color:#fff;padding:10px 14px;font-size:14px;display:flex;gap:10px;align-items:center;pointer-events:none}
+.view .tag i{width:8px;height:8px;border-radius:50%;background:var(--or);box-shadow:0 0 0 4px #ef7d1a44}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,6vw,80px);border-top:1px solid #ffffff1f}
+.facts div{padding:26px 20px 30px 0;border-right:1px solid #ffffff14}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-size:clamp(17px,1.8vw,21px);font-weight:600;color:#fff;line-height:1.3;margin-bottom:6px}
+.facts span{font-size:14px;color:#a9b6c0}
+.facts svg{width:30px;height:30px;margin-bottom:14px;stroke:var(--or);fill:none;stroke-width:1.6}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div{padding-left:0}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.about .big{font-size:clamp(22px,2.4vw,30px);line-height:1.4;font-weight:300;letter-spacing:-.01em;margin:0}
+.svc{display:grid;gap:0;border-top:1px solid var(--line)}
+.svc div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.svc small{font-size:14px;color:var(--or2);font-weight:600;padding-top:3px}
+.svc p{margin:4px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+
+/* showroom */
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-bottom:24px;border-bottom:1px solid #ffffff1f}
+.tabs button{flex:none;background:none;border:0;color:#a9b6c0;font:500 15px "Be Vietnam Pro",sans-serif;padding:14px 16px;min-height:48px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button[aria-pressed=true]{color:#fff;border-color:var(--or)}
+.tabs button span{font-size:13px;opacity:.7;margin-left:6px}
+.srch{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.srch input{flex:1 1 260px;min-height:48px;background:#ffffff0d;border:1px solid #ffffff26;color:#fff;font:16px "Be Vietnam Pro",sans-serif;padding:0 16px;border-radius:2px}
+.srch input::placeholder{color:#8795a0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:1060px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}}
+.cell{all:unset;cursor:pointer;display:block;position:relative;background:var(--navy2);aspect-ratio:4/5;overflow:hidden;border-radius:2px}
+.cell:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.cell img,.cell svg.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cell:hover img,.cell:hover svg.ph{transform:scale(1.05)}
+.cell .cap{position:absolute;left:0;right:0;bottom:0;padding:44px 16px 16px;background:linear-gradient(transparent,#0a1117f2)}
+.cell .cap small{display:block;color:var(--or);font-size:13px;font-weight:600}
+.cell .cap b{display:block;color:#fff;font-weight:600;font-size:16px;line-height:1.3}
+.cell .deg{position:absolute;top:12px;right:12px;background:#0f1921cc;color:#fff;font-size:13px;font-weight:600;padding:4px 9px;border-radius:2px}
+.more{display:flex;justify-content:center;margin-top:28px}
+.empty{padding:40px;text-align:center;color:#a9b6c0;border:1px dashed #ffffff33}
+
+/* viewer modal */
+dialog{border:0;padding:0;width:min(1200px,96vw);max-width:none;max-height:94vh;background:#0a1117;color:#fff}
+dialog::backdrop{background:#05090ce6}
+.vbar{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;border-bottom:1px solid #ffffff1a}
+.vbar div{flex:1}
+.vbar small{display:block;color:var(--or);font-size:13px;font-weight:600}
+.vbar b{font-weight:600}
+.vbar button,.vbar a{all:unset;cursor:pointer;display:grid;place-items:center;min-width:44px;height:44px;padding:0 10px;font-size:14px;color:#c9d3da;border:1px solid #ffffff26;border-radius:2px}
+.vbar button:hover,.vbar a:hover{color:#fff;border-color:#fff}
+.vbody{position:relative;height:min(72vh,720px)}
+.vbody iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vbody .alt{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+@media(max-width:560px){.vbar .t{display:none}}
+
+/* projects */
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}
+@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.pj{all:unset;cursor:pointer;display:block}
+.pj .im{aspect-ratio:4/3;overflow:hidden;background:var(--soft);margin-bottom:14px}
+.pj img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.pj:hover img{transform:scale(1.04)}
+.pj small{color:var(--or2);font-weight:600;font-size:13px}
+.pj p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.pempty{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding:clamp(24px,4vw,44px);background:var(--card);border:1px solid var(--line)}
+.pempty p{margin:6px 0 0;color:var(--mute)}
+@media(max-width:640px){.pempty{grid-template-columns:minmax(0,1fr)}}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;padding:16px;overflow:auto;max-height:72vh}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal .main{grid-column:1/-1;aspect-ratio:16/9}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;list-style:none;padding:0;margin:0;counter-reset:s;border-top:1px solid var(--line)}
+.steps li{padding:28px 24px 8px 0;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);display:block;font-size:56px;font-weight:200;line-height:1;color:var(--or2);margin-bottom:18px;letter-spacing:-.04em}
+.steps p{color:var(--mute);font-size:15px;margin:8px 0 0}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}}
+.phones{display:grid;gap:12px;margin:28px 0}
+.phones a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;background:#ffffff0a;border:1px solid #ffffff1f;text-decoration:none;transition:border-color .2s}
+.phones a:hover{border-color:var(--or)}
+.phones b{font-size:clamp(22px,2.6vw,30px);font-weight:600;letter-spacing:-.01em;color:#fff}
+.phones span{color:#a9b6c0;font-size:14px}
+.info{display:grid;gap:18px}
+.info div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px}
+.info svg{width:22px;height:22px;stroke:var(--or);fill:none;stroke-width:1.7;margin-top:3px}
+.info small{display:block;color:#a9b6c0;font-size:13px}
+.info a{color:#fff}
+form{background:#ffffff08;border:1px solid #ffffff1f;padding:clamp(20px,3vw,36px)}
+label{display:block;font-size:14px;color:#c9d3da;margin-bottom:6px}
+input,select,textarea{width:100%;min-height:50px;font:16px "Be Vietnam Pro",sans-serif;background:#0a1117;color:#fff;border:1px solid #ffffff26;border-radius:2px;padding:10px 14px}
+textarea{min-height:110px;resize:vertical}
+.f{margin-bottom:16px}
+.fr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:520px){.fr{grid-template-columns:minmax(0,1fr)}}
+.ok{margin-top:16px;padding:16px;background:#ef7d1a1a;border-left:3px solid var(--or);display:none}
+.ok.on{display:block}
+.ok pre{white-space:pre-wrap;font:14px/1.5 "Be Vietnam Pro",sans-serif;background:#0a1117;padding:12px;margin:10px 0}
+.ok .acts{gap:8px}
+
+footer{background:#0a1117;color:#8795a0;font-size:14px;padding-block:28px}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+footer a{color:#a9b6c0}
+
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;display:grid;gap:10px}
+.fab a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--or);color:#fff;text-decoration:none;font-weight:700;font-size:13px;box-shadow:0 10px 30px #0006}
+.fab a.z{background:#0068ff}
+.fab svg{width:24px;height:24px;fill:#fff}
+</style>
+</head>
+<body>
+<header>
+ <div class="in">
+  <a class="logo" href="#top" aria-label="Thiên Quân, về đầu trang">
+   <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#ef7d1a"/><path d="M9 31V15l11-6 11 6v16h-6V19l-5-3-5 3v12z" fill="#fff"/><rect x="18" y="22" width="4" height="9" fill="#fff"/></svg>
+   <div><b>THIÊN QUÂN</b><span>Xây dựng · Nội thất</span></div>
+  </a>
+  <nav aria-label="Mục lục">
+   <a href="#gioi-thieu">Giới thiệu</a><a href="#showroom">Showroom ảo</a><a href="#du-an">Dự án</a><a href="#quy-trinh">Quy trình</a><a href="#lien-he">Liên hệ</a>
+  </nav>
+  <a class="btn call" id="hdrCall" href="tel:0983824645">Gọi 0983 824 645</a>
+ </div>
+</header>
+
+<section class="band dark hero" id="top">
+ <div class="in">
+  <div>
+   <div class="kick">Phước Hải · Bà Rịa - Vũng Tàu</div>
+   <h1 id="hTitle">Xây nhà trọn gói, <em>nội thất</em> làm tại xưởng</h1>
+   <p class="lead" id="hLead">Thiết kế và thi công theo yêu cầu: nhà phố, biệt thự, căn hộ, homestay, shop và showroom.</p>
+   <div class="acts"><a class="btn" href="#showroom">Vào showroom ảo</a><a class="btn line" href="#lien-he">Nhận báo giá miễn phí</a></div>
+  </div>
+  <div class="view" id="heroView">
+   <svg viewBox="0 0 800 600" aria-hidden="true">
+    <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3344"/><stop offset="1" stop-color="#e9a15f"/></linearGradient><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd59a"/><stop offset="1" stop-color="#f29a45"/></linearGradient></defs>
+    <rect width="800" height="600" fill="url(#sk)"/>
+    <path d="M0 470 L800 470 L800 600 L0 600z" fill="#141f28"/>
+    <path d="M0 440 q120-50 240-20 t260 0 t300-20 V470 H0z" fill="#22384a" opacity=".7"/>
+    <rect x="200" y="150" width="400" height="320" fill="#eef0f1"/>
+    <rect x="200" y="150" width="400" height="320" fill="#000" opacity=".04"/>
+    <rect x="460" y="150" width="140" height="320" fill="#d9dcdf"/>
+    <path d="M170 150 H630 V128 H170z" fill="#2a3640"/>
+    <path d="M170 300 H630 V284 H170z" fill="#2a3640"/>
+    <rect x="230" y="178" width="200" height="96" fill="url(#gl)"/>
+    <path d="M230 178 h60 l-40 96 h-20z" fill="#fff" opacity=".25"/>
+    <rect x="480" y="178" width="96" height="96" fill="#8b5a33"/>
+    <rect x="484" y="182" width="8" height="88" fill="#6e4628"/><rect x="500" y="182" width="8" height="88" fill="#6e4628"/><rect x="516" y="182" width="8" height="88" fill="#6e4628"/><rect x="532" y="182" width="8" height="88" fill="#6e4628"/><rect x="548" y="182" width="8" height="88" fill="#6e4628"/><rect x="564" y="182" width="8" height="88" fill="#6e4628"/>
+    <rect x="230" y="320" width="130" height="150" fill="url(#gl)"/>
+    <rect x="292" y="320" width="6" height="150" fill="#2a3640"/>
+    <rect x="390" y="320" width="180" height="150" fill="#3a2a1f"/>
+    <rect x="398" y="328" width="164" height="142" fill="#6e4628"/>
+    <path d="M398 344 h164 M398 360 h164 M398 376 h164 M398 392 h164 M398 408 h164 M398 424 h164 M398 440 h164 M398 456 h164" stroke="#5a3a20" stroke-width="3"/>
+    <rect x="180" y="470" width="440" height="8" fill="#0a1117" opacity=".5"/>
+    <ellipse cx="150" cy="430" rx="46" ry="70" fill="#35543c"/><ellipse cx="135" cy="410" rx="26" ry="44" fill="#4b7352"/><rect x="146" y="460" width="8" height="12" fill="#2a1d14"/>
+    <ellipse cx="672" cy="420" rx="56" ry="84" fill="#2f4c36"/><ellipse cx="690" cy="396" rx="30" ry="52" fill="#4b7352"/><rect x="668" y="460" width="8" height="14" fill="#2a1d14"/>
+    <text x="400" y="545" text-anchor="middle" fill="#a9b6c0" font-family="Be Vietnam Pro, sans-serif" font-size="18">Bản xem thử: trên web thật, khung này là ảnh 3D xoay 360 độ</text>
+   </svg>
+   <div class="tag"><i></i><span id="heroTag">Kéo để xoay 360 độ</span></div>
+  </div>
+ </div>
+ <div class="in facts" id="facts"></div>
+</section>
+
+<section class="band" id="gioi-thieu">
+ <div class="in about">
+  <div>
+   <div class="kick">Về Thiên Quân</div>
+   <h2 id="aName">Thiết Kế Xây Dựng - Nội Thất Thiên Quân</h2>
+  </div>
+  <div>
+   <p class="big" id="aText"></p>
+  </div>
+ </div>
+ <div class="in" style="margin-top:clamp(40px,6vw,80px)">
+  <div class="head"><h3 style="font-size:24px">Dịch vụ</h3></div>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section class="band dark" id="showroom">
+ <div class="in">
+  <div class="head">
+   <div><div class="kick">Showroom ảo</div><h2>Đi xem trước căn nhà của bạn</h2></div>
+   <p class="lead">Mỗi phương án là một không gian 3D xoay 360 độ. Bấm vào để bước vào bên trong, kéo để nhìn quanh.</p>
+  </div>
+  <div class="tabs" id="tabs" role="group" aria-label="Nhóm công trình"></div>
+  <div class="srch"><input id="q" type="search" placeholder="Tìm theo tên, ví dụ: homestay, gác lửng, mái Thái" aria-label="Tìm mẫu 3D"></div>
+  <div class="grid" id="grid"></div>
+  <div class="more"><button class="btn line" id="moreBtn" type="button">Xem thêm</button></div>
+ </div>
+</section>
+<dialog id="viewer" aria-label="Xem 3D">
+ <div class="vbar">
+  <div><small id="vGroup"></small><b id="vName"></b></div>
+  <button id="vPrev" type="button" aria-label="Mẫu trước">‹</button>
+  <button id="vNext" type="button" aria-label="Mẫu sau">›</button>
+  <a id="vOpen" href="#" target="_blank" rel="noopener"><span class="t">Toàn màn hình</span><span aria-hidden="true">↗</span></a>
+  <button id="vClose" type="button" aria-label="Đóng">✕</button>
+ </div>
+ <div class="vbody" id="vBody"></div>
+</dialog>
+
+<section class="band" id="du-an">
+ <div class="in">
+  <div class="head">
+   <div><div class="kick">Dự án đã thi công</div><h2>Công trình thực tế</h2></div>
+   <p class="lead">Hình ảnh chụp tại công trình Thiên Quân đã xây dựng và bàn giao.</p>
+  </div>
+  <div id="pj"></div>
+ </div>
+</section>
+<dialog id="gallery" aria-label="Ảnh dự án">
+ <div class="vbar"><div><small id="gGroup"></small><b id="gName"></b></div><button id="gClose" type="button" aria-label="Đóng">✕</button></div>
+ <div id="gBody"></div>
+</dialog>
+
+<section class="band soft" id="quy-trinh">
+ <div class="in">
+  <div class="head"><div><div class="kick">Quy trình</div><h2>Bốn bước từ ý tưởng đến chìa khoá</h2></div></div>
+  <ol class="steps">
+   <li><h3>Tư vấn, khảo sát</h3><p>Gọi hoặc nhắn tin, Thiên Quân đến xem đất, xem nhà và nghe nhu cầu của bạn.</p></li>
+   <li><h3>Thiết kế 3D, báo giá</h3><p>Phương án 3D xoay 360 độ và báo giá chi tiết, nhanh và miễn phí.</p></li>
+   <li><h3>Thi công, sản xuất</h3><p>Xây dựng tại công trình, nội thất gia công bằng máy CNC tại xưởng.</p></li>
+   <li><h3>Bàn giao</h3><p>Lắp đặt hoàn thiện, kiểm tra cùng chủ nhà và bàn giao.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band dark" id="lien-he">
+ <div class="in ct">
+  <div>
+   <div class="kick">Liên hệ</div>
+   <h2>Nhận tư vấn và báo giá miễn phí</h2>
+   <div class="phones" id="phones"></div>
+   <div class="info">
+    <div><svg viewBox="0 0 24 24"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><small>Địa chỉ</small><a id="addr" href="#" target="_blank" rel="noopener"></a></div></div>
+    <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Giờ làm việc</small><span id="hours"></span></div></div>
+    <div><svg viewBox="0 0 24 24"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg><div><small>Facebook</small><a id="fb" href="#" target="_blank" rel="noopener">Trang Facebook Thiên Quân</a></div></div>
+   </div>
+  </div>
+  <form id="form" novalidate>
+   <h3 style="margin-bottom:18px">Để lại lời nhắn</h3>
+   <div class="fr">
+    <div class="f"><label for="fName">Họ tên</label><input id="fName" autocomplete="name"></div>
+    <div class="f"><label for="fPhone">Số điện thoại</label><input id="fPhone" type="tel" autocomplete="tel"></div>
+   </div>
+   <div class="f"><label for="fNeed">Bạn cần</label><select id="fNeed"><option>Xây nhà trọn gói</option><option>Thiết kế nhà</option><option>Làm nội thất</option><option>Homestay, shop, showroom</option><option>Cải tạo nhà</option><option>Khác</option></select></div>
+   <div class="f"><label for="fMsg">Lời nhắn</label><textarea id="fMsg" placeholder="Ví dụ: đất 5x20 m ở Phước Hải, muốn xây nhà 2 tầng"></textarea></div>
+   <button class="btn" type="submit" style="width:100%">Soạn tin gửi Thiên Quân</button>
+   <div class="ok" id="ok" aria-live="polite"></div>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="in">
+  <span>© <span id="yr">2026</span> <span id="fName2">Thiết Kế Xây Dựng - Nội Thất Thiên Quân</span></span>
+  <span><a href="#top">Lên đầu trang</a> · <a href="/admin/" rel="nofollow">Quản trị</a></span>
+ </div>
+</footer>
+
+<div class="fab">
+ <a id="fabCall" href="tel:0983824645" aria-label="Gọi điện"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a>
+ <a class="z" id="fabZalo" href="https://zalo.me/0983824645" target="_blank" rel="noopener" aria-label="Nhắn Zalo">Zalo</a>
+</div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(u||'')||/^\/[^/]/.test(u||'')?u:'';
+const digits=s=>String(s||'').replace(/\D/g,'');
+const PREVIEW=!!window.__DATA;
+const load=async f=>PREVIEW?window.__DATA[f]:(await fetch('/content/'+f+'.json',{cache:'no-cache'})).json();
+
+const ICON={
+ 'Nhà phố & sân vườn':'M30 150V80l50-35 50 35v70M60 150v-40h40v40M20 150h160',
+ 'Chung cư':'M50 150V40h100v110M70 60h15M115 60h15M70 85h15M115 85h15M70 110h15M115 110h15M90 150v-20h20v20',
+ 'Homestay & shop':'M30 150V90l70-40 70 40v60M30 90h140M60 150v-35h30v35M115 110h35v20h-35z',
+ 'Duplex':'M40 150V50h120v100M40 100h120M70 70h20M110 70h20M70 120h20M110 125v25'
+};
+const ph=(it,i)=>`<svg class="ph" viewBox="0 0 200 250" aria-hidden="true"><rect width="200" height="250" fill="${['#172531','#1b2c3a','#14212b','#1e3040'][i%4]}"/><path d="${ICON[it.nhom]||ICON['Nhà phố & sân vườn']}" transform="translate(0 20)" fill="none" stroke="#ef7d1a" stroke-width="2" opacity=".85"/><circle cx="100" cy="98" r="78" fill="none" stroke="#ffffff10"/><text x="16" y="34" fill="#ffffff40" font-family="Be Vietnam Pro,sans-serif" font-size="13">${String(i+1).padStart(2,'0')}</text></svg>`;
+
+(async()=>{
+ let S={},SH={items:[]},PJ={items:[]};
+ try{[S,SH,PJ]=await Promise.all(['site','showroom','projects'].map(load))}catch(e){console.log('load failed',e)}
+
+ /* company */
+ if(S.ten){$('aName').textContent=S.ten;$('fName2').textContent=S.ten}
+ $('aText').textContent=S.gioi_thieu||'';
+ if(S.khau_hieu)document.title='Thiên Quân - '+S.khau_hieu;
+ $('facts').innerHTML=(S.diem_manh||[]).slice(0,4).map((d,i)=>`<div><svg viewBox="0 0 24 24">${['<path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/>','<circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3"/>','<path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/>','<path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>'][i]}</svg><b>${esc(d.tieu_de)}</b><span>${esc(d.mo_ta)}</span></div>`).join('');
+ $('svc').innerHTML=(S.dich_vu||[]).map((d,i)=>`<div><small>${String(i+1).padStart(2,'0')}</small><div><h3>${esc(d.ten)}</h3><p>${esc(d.mo_ta)}</p></div></div>`).join('');
+ const ph1=(S.dien_thoai||[])[0];
+ if(ph1){$('hdrCall').href=$('fabCall').href='tel:'+digits(ph1.so);$('hdrCall').textContent='Gọi '+ph1.so}
+ $('phones').innerHTML=(S.dien_thoai||[]).map(p=>`<a href="tel:${digits(p.so)}"><b>${esc(p.so)}</b><span>${esc(p.ten)}</span></a>`).join('');
+ $('addr').textContent=S.dia_chi||'';$('addr').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(S.dia_chi||'');
+ $('hours').textContent=S.gio_lam_viec||'';
+ if(safe(S.facebook))$('fb').href=S.facebook;
+ const zl=digits(S.zalo);if(zl)$('fabZalo').href='https://zalo.me/'+zl;
+ $('yr').textContent=new Date().getFullYear();
+
+ /* showroom */
+ const items=(SH.items||[]).filter(it=>it&&it.ten&&safe(it.link));
+ const groups=[...new Set(items.map(i=>i.nhom))];
+ let g='Tất cả',q='',shown=12,list=[];
+ const drawTabs=()=>{$('tabs').innerHTML=['Tất cả',...groups].map(x=>`<button type="button" data-g="${esc(x)}" aria-pressed="${x===g}">${esc(x)}<span>${x==='Tất cả'?items.length:items.filter(i=>i.nhom===x).length}</span></button>`).join('')};
+ const draw=()=>{
+  const k=q.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+  list=items.filter(i=>(g==='Tất cả'||i.nhom===g)&&(!k||(i.ten+' '+i.nhom).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').includes(k)));
+  $('grid').innerHTML=list.length?list.slice(0,shown).map((it,i)=>`<button class="cell" type="button" data-i="${i}">${safe(it.anh)?`<img src="${esc(it.anh)}" alt="" loading="lazy">`:ph(it,i)}<span class="deg">360°</span><span class="cap"><small>${esc(it.nhom)}</small><b>${esc(it.ten)}</b></span></button>`).join(''):'<div class="empty" style="grid-column:1/-1">Không tìm thấy mẫu phù hợp.</div>';
+  $('moreBtn').parentElement.style.display=list.length>shown?'':'none';
+ };
+ drawTabs();draw();
+ $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g=b.dataset.g;shown=12;drawTabs();draw()});
+ $('q').addEventListener('input',e=>{q=e.target.value;shown=12;draw()});
+ $('moreBtn').addEventListener('click',()=>{shown+=12;draw()});
+
+ /* hero: live 3D of the first model on the real site */
+ if(PREVIEW)$('heroTag').parentElement.style.display='none';
+ if(!PREVIEW&&items[0]){$('heroView').insertAdjacentHTML('afterbegin',`<iframe src="${esc(items[0].link)}" title="${esc(items[0].ten)}" loading="lazy" allow="fullscreen; gyroscope; accelerometer"></iframe>`);$('heroTag').textContent=items[0].ten+' · kéo để xoay 360 độ'}
+
+ const V=$('viewer');let cur=0;
+ const open=i=>{cur=(i+list.length)%list.length;const it=list[cur];
+  $('vGroup').textContent=it.nhom;$('vName').textContent=it.ten;$('vOpen').href=it.link;
+  $('vBody').innerHTML=PREVIEW?`<div class="alt"><div><p>Bản xem thử không nhúng được ảnh 3D. Trên web thật, ảnh 3D hiện ngay tại đây.</p><a class="btn" href="${esc(it.link)}" target="_blank" rel="noopener">Mở ảnh 3D ở tab mới</a></div></div>`:`<iframe src="${esc(it.link)}" title="${esc(it.ten)}" allow="fullscreen; gyroscope; accelerometer"></iframe>`;
+  if(!V.open)V.showModal()};
+ $('grid').addEventListener('click',e=>{const b=e.target.closest('.cell');if(b)open(+b.dataset.i)});
+ $('vPrev').addEventListener('click',()=>open(cur-1));$('vNext').addEventListener('click',()=>open(cur+1));
+ $('vClose').addEventListener('click',()=>V.close());
+ V.addEventListener('close',()=>{$('vBody').innerHTML=''});
+ V.addEventListener('click',e=>{if(e.target===V)V.close()});
+
+ /* projects */
+ const P=(PJ.items||[]).filter(p=>p&&p.ten);
+ $('pj').innerHTML=P.length?`<div class="pgrid">${P.map((p,i)=>`<button class="pj" type="button" data-i="${i}"><div class="im">${safe(p.anh_bia)?`<img src="${esc(p.anh_bia)}" alt="${esc(p.ten)}" loading="lazy">`:''}</div><small>${esc([p.nhom,p.nam].filter(Boolean).join(' · '))}</small><h3>${esc(p.ten)}</h3><p>${esc(p.dia_diem||'')}</p></button>`).join('')}</div>`
+  :`<div class="pempty"><div><h3>Hình ảnh công trình đang được cập nhật</h3><p>Trong lúc chờ, bạn xem các phương án 3D ở showroom ảo hoặc theo dõi công trình mới trên Facebook.</p></div><a class="btn" href="${esc(safe(S.facebook)||'#lien-he')}" target="_blank" rel="noopener">Xem trên Facebook</a></div>`;
+ const G=$('gallery');
+ $('pj').addEventListener('click',e=>{const b=e.target.closest('.pj');if(!b)return;const p=P[+b.dataset.i];
+  $('gGroup').textContent=[p.nhom,p.dia_diem,p.nam].filter(Boolean).join(' · ');$('gName').textContent=p.ten;
+  const imgs=[p.anh_bia,...(p.anh||[]).map(a=>typeof a==='string'?a:a&&a.anh)].filter(safe);
+  $('gBody').innerHTML=`${p.mo_ta?`<p style="padding:16px 18px 0;margin:0;color:#c9d3da">${esc(p.mo_ta)}</p>`:''}<div class="gal">${imgs.map((u,i)=>`<img src="${esc(u)}" alt="" loading="lazy"${i?'':' class="main"'}>`).join('')}</div>`;
+  G.showModal()});
+ $('gClose').addEventListener('click',()=>G.close());
+ G.addEventListener('click',e=>{if(e.target===G)G.close()});
+
+ /* contact form: no server, compose a message for Zalo / phone */
+ $('form').addEventListener('submit',e=>{
+  e.preventDefault();const ok=$('ok');ok.classList.add('on');
+  const n=$('fName').value.trim(),p=$('fPhone').value.trim();
+  if(!n||!p){ok.textContent='Bạn nhập giúp họ tên và số điện thoại nhé.';return}
+  const msg=`Chào Thiên Quân, tôi là ${n}, SĐT ${p}.\nTôi cần: ${$('fNeed').value}.\n${$('fMsg').value.trim()}`.trim();
+  ok.innerHTML=`<b>Tin nhắn đã soạn xong.</b> Bấm Sao chép rồi dán vào Zalo, hoặc gọi trực tiếp cho Thiên Quân.<pre id="okMsg"></pre><div class="acts"><button class="btn" type="button" id="cp">Sao chép</button><a class="btn line" href="${esc($('fabZalo').href)}" target="_blank" rel="noopener">Mở Zalo</a></div>`;
+  $('okMsg').textContent=msg;
+  $('cp').addEventListener('click',async ev=>{try{await navigator.clipboard.writeText(msg);ev.target.textContent='Đã sao chép'}catch{ev.target.textContent='Bôi đen để sao chép'}});
+ });
+})();
+
+/* Netlify Identity: send invite / login links to the admin page */
+if(/(invite|recovery|confirmation)_token|access_token/.test(location.hash)&&!PREVIEW){const s=document.createElement('script');s.src='https://identity.netlify.com/v1/netlify-identity-widget.js';s.onload=()=>{const ni=window.netlifyIdentity;ni.on('init',u=>{if(!u)ni.on('login',()=>{location.href='/admin/'})});ni.init()};document.head.appendChild(s)}
+}
+</script>
+</body>
+</html>
