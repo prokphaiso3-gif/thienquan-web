@@ -33,6 +33,19 @@ collections:
                 required: false
                 label_singular: ảnh
                 field: { label: Ảnh, name: anh, widget: image }
+      - name: mau_nha
+        label: Ảnh mẫu nhà (trang chủ, tự chạy)
+        file: content/mau_nha.json
+        fields:
+          - { label: Tiêu đề mục, name: tieu_de, widget: string }
+          - label: Danh sách ảnh
+            name: items
+            label_singular: ảnh
+            widget: list
+            summary: "{{fields.ten}}"
+            fields:
+              - { label: Ảnh, name: anh, widget: image }
+              - { label: Tên mẫu, name: ten, widget: string, required: false }
       - name: showroom
         label: Showroom ảo (3D)
         file: content/showroom.json
