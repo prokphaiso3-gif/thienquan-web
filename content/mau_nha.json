@@ -1,65 +1,145 @@
 {
-  "tieu_de": "Mẫu nhà phố 5x15",
+  "tieu_de": "Mẫu nhà Thiên Quân",
   "items": [
     {
       "anh": "/images/mau/mau-01.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-02.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-03.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-04.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-05.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-06.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-07.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-08.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-09.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-10.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-11.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-12.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-13.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-14.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
     },
     {
       "anh": "/images/mau/mau-15.jpg",
-      "ten": "Mặt tiền nhà phố 5x15"
+      "ten": "Mặt tiền nhà phố 5x15",
+      "nhom": "Nhà phố 5x15"
+    },
+    {
+      "anh": "/images/mau/cap4-01.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-02.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-03.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-04.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-05.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-06.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-07.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-08.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-09.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-10.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-11.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-12.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
+    },
+    {
+      "anh": "/images/mau/cap4-13.jpg",
+      "ten": "Mẫu nhà cấp 4",
+      "nhom": "Nhà cấp 4"
     }
   ]
 }
