@@ -79,6 +79,10 @@ header .call{flex:none;min-height:44px;padding:0 20px;font-size:12px}
 .stage figure.on{opacity:1;z-index:2}
 .stage figure img{width:100%;height:100%;object-fit:cover}
 .stage figure.on img{animation:kb 7s ease-out both}
+.stage figure .fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(22px) brightness(.62) saturate(1.1);transform:scale(1.2);display:none}
+.stage figure.wide .fill{display:block;animation:none!important}
+.stage figure.wide .main{position:relative;object-fit:contain;z-index:1}
+.stage figure .cap{position:absolute;left:28px;top:28px;z-index:4;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#fff;background:#12141699;padding:6px 10px}
 @keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
 .stage .deco{position:absolute;left:-22px;top:22px;bottom:-22px;right:22px;border:1px solid var(--gold);opacity:.55;z-index:-1}
 .sbar{position:absolute;left:0;right:0;bottom:-58px;display:flex;align-items:center;gap:18px;font-size:13px;color:#c8c1b6}
@@ -113,6 +117,14 @@ header .call{flex:none;min-height:44px;padding:0 20px;font-size:12px}
 @keyframes mq{to{transform:translateX(calc(-50% - 9px))}}
 .card{all:unset;cursor:zoom-in;flex:none;width:clamp(220px,22vw,320px);position:relative}
 .card .im{aspect-ratio:3/4;overflow:hidden;background:var(--sand)}
+.card.wide{width:clamp(440px,44vw,640px)}
+.card.wide .im{aspect-ratio:3/2}
+@media(max-width:600px){.card.wide{width:clamp(300px,80vw,440px)}.card{width:clamp(200px,52vw,300px)}}
+.mtabs{display:flex;gap:6px;flex-wrap:wrap;padding:0 max(5vw,18px);max-width:calc(1280px + 10vw);margin:0 auto 28px}
+.mtabs button{all:unset;cursor:pointer;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;border:1px solid var(--line);color:var(--mute);transition:.3s}
+.mtabs button:hover{border-color:var(--goldd);color:var(--goldd)}
+.mtabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.mtabs button span{color:var(--gold);margin-left:8px}
 .card img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .card:hover img{transform:scale(1.06)}
 .card span{display:flex;justify-content:space-between;gap:10px;padding-top:12px;font-size:13px;color:var(--mute);letter-spacing:.04em}
@@ -294,11 +306,12 @@ footer a{color:#c8c1b6}
 
 <section class="band mq light" id="mau-nha">
  <div class="head rv">
-  <div><div class="kick">Mẫu nhà Thiên Quân</div><h2 id="mqTitle">Mẫu nhà phố <em>5x15</em></h2></div>
-  <p class="lead">Các phương án mặt tiền Thiên Quân đã thiết kế. Rê chuột để dừng, bấm vào ảnh để xem lớn.</p>
+  <div><div class="kick">Bộ sưu tập mẫu nhà</div><h2 id="mqTitle">Mẫu nhà <em>Thiên Quân</em></h2></div>
+  <p class="lead">Nhà phố, nhà cấp 4 và nhiều phương án Thiên Quân đã thiết kế. Rê chuột để dừng, bấm vào ảnh để xem lớn.</p>
  </div>
+ <div class="mtabs" id="mtabs" role="group" aria-label="Loại nhà"></div>
  <div class="track" id="track"></div>
- <div class="mqnote"><span>Thích mẫu nào, nhắn số thứ tự cho Thiên Quân để được tư vấn.</span></div>
+ <div class="mqnote"><span>Thích mẫu nào, nhắn mã mẫu (ví dụ C4-03) cho Thiên Quân để được tư vấn.</span></div>
 </section>
 <dialog id="lb" aria-label="Xem ảnh mẫu nhà">
  <div class="vbar"><div><small id="lbNum"></small><b id="lbName"></b></div><button id="lbPrev" type="button" aria-label="Ảnh trước">←</button><button id="lbNext" type="button" aria-label="Ảnh sau">→</button><button id="lbClose" type="button" aria-label="Đóng">✕</button></div>
@@ -421,6 +434,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const safe=u=>/^https:\/\//.test(u||'')||/^\/[^/]/.test(u||'')?u:'';
 const digits=s=>String(s||'').replace(/\D/g,'');
 const pad=n=>String(n).padStart(2,'0');
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const load=async f=>(await fetch('/content/'+f+'.json',{cache:'no-cache'})).json();
 
@@ -443,24 +457,39 @@ const ph=(it,i)=>`<svg class="ph" viewBox="0 0 200 200" aria-hidden="true"><rect
  try{[S,SH,PJ,MN]=await Promise.all(['site','showroom','projects','mau_nha'].map(f=>load(f).catch(()=>({}))))}catch(e){console.log('load failed',e)}
 
  /* ===== hero slideshow + marquee (house designs) ===== */
- const M=(MN.items||[]).filter(m=>m&&safe(m.anh));
- if(MN.tieu_de){const t=String(MN.tieu_de),m=t.match(/^(.*?)(\S+)$/);$('mqTitle').innerHTML=m?`${esc(m[1])}<em>${esc(m[2])}</em>`:esc(t)}
+ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+ const ABBR=g=>{const t=norm(String(g||'Mẫu'));if(/cap 4/.test(t))return 'C4';if(/pho/.test(t))return 'NP';if(/biet thu/.test(t))return 'BT';return t.split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase()||'MN'};
+ const cnt={};
+ const M=(MN.items||[]).filter(m=>m&&safe(m.anh)).map(m=>{const g=m.nhom||'Mẫu nhà';cnt[g]=(cnt[g]||0)+1;return {...m,nhom:g,ma:ABBR(g)+'-'+pad(cnt[g])}});
+ if(MN.tieu_de){const t=String(MN.tieu_de),m=t.match(/^(.*?)(\S+\s\S+)$/);$('mqTitle').innerHTML=m?`${esc(m[1])}<em>${esc(m[2])}</em>`:esc(t)}
+ /* mark landscape photos so they are shown whole */
+ const markWide=(root,sel)=>root.querySelectorAll('img.main,.card img').forEach(im=>{const f=()=>{if(im.naturalWidth>im.naturalHeight*1.05)im.closest(sel).classList.add('wide')};im.complete&&im.naturalWidth?f():im.addEventListener('load',f,{once:true})});
  if(M.length){
-  $('slides').innerHTML=M.map((m,i)=>`<figure${i?'':' class="on"'}><img src="${esc(m.anh)}" alt="${esc(m.ten||'Mẫu nhà Thiên Quân')}"${i>1?' loading="lazy"':''}></figure>`).join('');
-  $('heroBg').innerHTML=M.map((m,i)=>`<img src="${esc(m.anh)}" alt=""${i?' loading="lazy"':' class="on"'}>`).join('');
-  $('sTot').textContent='/ '+pad(M.length);
+  const H=shuffle(M);
+  $('slides').innerHTML=H.map((m,i)=>`<figure${i?'':' class="on"'}><img class="fill" src="${esc(m.anh)}" alt=""${i>1?' loading="lazy"':''}><img class="main" src="${esc(m.anh)}" alt="${esc(m.ten||'Mẫu nhà Thiên Quân')}"${i>1?' loading="lazy"':''}><span class="cap">${esc(m.nhom)} · ${esc(m.ma)}</span></figure>`).join('');
+  markWide($('slides'),'figure');
+  $('heroBg').innerHTML=H.map((m,i)=>`<img src="${esc(m.anh)}" alt=""${i?' loading="lazy"':' class="on"'}>`).join('');
+  $('sTot').textContent='/ '+pad(H.length);
   const F=[...$('slides').children],B=[...$('heroBg').children];let si=0,tm;
-  const go=n=>{F[si].classList.remove('on');B[si].classList.remove('on');si=(n+M.length)%M.length;F[si].classList.add('on');B[si].classList.add('on');$('sNum').textContent=pad(si+1);
+  const go=n=>{F[si].classList.remove('on');B[si].classList.remove('on');si=(n+H.length)%H.length;F[si].classList.add('on');B[si].classList.add('on');$('sNum').textContent=pad(si+1);
+   const nx=F[(si+1)%H.length].querySelectorAll('img');nx.forEach(im=>im.loading='eager');
    const p=$('sPg');p.classList.remove('run');void p.offsetWidth;if(!RM)p.classList.add('run');clearTimeout(tm);if(!RM)tm=setTimeout(()=>go(si+1),5500)};
   $('sPrev').addEventListener('click',()=>go(si-1));$('sNext').addEventListener('click',()=>go(si+1));
   document.addEventListener('visibilitychange',()=>{if(document.hidden)clearTimeout(tm);else go(si)});
   go(0);
-  /* marquee: list twice for a seamless loop */
-  const card=(m,i,dup)=>`<button class="card" type="button" data-i="${i}"${dup?' tabindex="-1" aria-hidden="true"':''}><div class="im"><img src="${esc(m.anh)}" alt="${dup?'':esc(m.ten||'')}" loading="lazy"></div><span><i>${pad(i+1)}</i>${esc(m.ten||'')}</span></button>`;
-  $('track').innerHTML=M.map((m,i)=>card(m,i)).join('')+M.map((m,i)=>card(m,i,1)).join('');
-  $('track').style.setProperty('--dur',Math.max(40,M.length*6)+'s');
+  /* marquee with type filter; list twice for a seamless loop */
+  const MG=[...new Set(M.map(m=>m.nhom))];let mg='Tất cả',ML=[];
+  const card=(m,i,dup)=>`<button class="card" type="button" data-i="${i}"${dup?' tabindex="-1" aria-hidden="true"':''}><div class="im"><img src="${esc(m.anh)}" alt="${dup?'':esc(m.ten||'')}" loading="lazy"></div><span><i>${esc(m.ma)}</i>${esc(m.ten||m.nhom)}</span></button>`;
+  const drawM=()=>{
+   $('mtabs').innerHTML=MG.length>1?['Tất cả',...MG].map(x=>`<button type="button" data-g="${esc(x)}" aria-pressed="${x===mg}">${esc(x)}<span>${x==='Tất cả'?M.length:M.filter(m=>m.nhom===x).length}</span></button>`).join(''):'';
+   ML=mg==='Tất cả'?shuffle(M):M.filter(m=>m.nhom===mg);
+   $('track').innerHTML=ML.map((m,i)=>card(m,i)).join('')+ML.map((m,i)=>card(m,i,1)).join('');
+   $('track').style.setProperty('--dur',Math.max(40,ML.length*6)+'s');
+   markWide($('track'),'.card')};
+  drawM();
+  $('mtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mg=b.dataset.g;drawM()});
   const L=$('lb');let li=0;
-  const lo=i=>{li=(i+M.length)%M.length;$('lbImg').src=M[li].anh;$('lbImg').alt=M[li].ten||'';$('lbName').textContent=M[li].ten||'Mẫu nhà Thiên Quân';$('lbNum').textContent='Mẫu số '+pad(li+1)+' / '+pad(M.length);if(!L.open)L.showModal()};
+  const lo=i=>{li=(i+ML.length)%ML.length;const m=ML[li];$('lbImg').src=m.anh;$('lbImg').alt=m.ten||'';$('lbName').textContent=m.ten||'Mẫu nhà Thiên Quân';$('lbNum').textContent=m.nhom+' · mã '+m.ma;if(!L.open)L.showModal()};
   $('track').addEventListener('click',e=>{const b=e.target.closest('.card');if(b)lo(+b.dataset.i)});
   $('lbPrev').addEventListener('click',()=>lo(li-1));$('lbNext').addEventListener('click',()=>lo(li+1));
   $('lbClose').addEventListener('click',()=>L.close());L.addEventListener('click',e=>{if(e.target===L||e.target.classList.contains('lbody'))L.close()});
@@ -488,7 +517,6 @@ const ph=(it,i)=>`<svg class="ph" viewBox="0 0 200 200" aria-hidden="true"><rect
  const groups=[...new Set(items.map(i=>i.nhom))];
  let g='Tất cả',q='',shown=12,list=[];
  const drawTabs=()=>{$('tabs').innerHTML=['Tất cả',...groups].map(x=>`<button type="button" data-g="${esc(x)}" aria-pressed="${x===g}">${esc(x)}<span>${x==='Tất cả'?items.length:items.filter(i=>i.nhom===x).length}</span></button>`).join('')};
- const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
  const draw=()=>{
   const k=norm(q.trim());
   list=items.filter(i=>(g==='Tất cả'||i.nhom===g)&&(!k||norm(i.ten+' '+i.nhom).includes(k)));
