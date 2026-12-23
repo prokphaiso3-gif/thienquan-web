@@ -42,10 +42,11 @@ collections:
             name: items
             label_singular: ảnh
             widget: list
-            summary: "{{fields.ten}}"
+            summary: "{{fields.nhom}} · {{fields.ten}}"
             fields:
               - { label: Ảnh, name: anh, widget: image }
               - { label: Tên mẫu, name: ten, widget: string, required: false }
+              - { label: Loại nhà, name: nhom, widget: select, options: ["Nhà phố 5x15", "Nhà cấp 4", "Biệt thự", "Nhà phố", "Khác"], default: "Nhà cấp 4" }
       - name: showroom
         label: Showroom ảo (3D)
         file: content/showroom.json
